@@ -4,17 +4,17 @@
 <<
 /Type /Catalog
 /Pages 2 0 R
-/Outlines 44 0 R
-/Names 72 0 R
+/Outlines 45 0 R
+/Names 73 0 R
 /PageMode /UseOutlines
-/OpenAction 88 0 R
+/OpenAction 89 0 R
 >>
 endobj
 2 0 obj
 <<
 /Type /Pages
 /Count 2
-/Kids [ 3 0 R 41 0 R ]
+/Kids [ 3 0 R 42 0 R ]
 >>
 endobj
 3 0 obj
@@ -24,12 +24,12 @@ endobj
 /Resources 5 0 R
 /MediaBox [ 0 0 595.276 841.89 ]
 /Parent 2 0 R
-/Annots [ 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 90 0 R ]
+/Annots [ 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 91 0 R 92 0 R ]
 >>
 endobj
 4 0 obj
 <<
-/Length 9652
+/Length 9686
 >>
 stream
 0 g 0 G
@@ -114,7 +114,7 @@ Q
 BT
 /F79 9.9626 Tf 37.349 507.612 Td [(\225)]TJ
 0 g 0 G
-/F78 9.9626 Tf 9.424 0.1 Td [(Omission-based)-250(Deception)-250(Fake)-250(News)-250(Detection)-250(Dataset)]TJ/F84 9.9626 Tf [-21414(Apr)74(.)-310(2026)]TJ
+/F78 9.9626 Tf 9.424 0.1 Td 0 0 0.78 rg [(Omission-based)-250(Deception)-250(Fake)-250(News)-250(Detection)-250(Dataset)]TJ 0 g /F84 9.9626 Tf [-21414(Apr)74(.)-310(2026)]TJ
 0 g 0 G
 /F85 7.2667 Tf 0.066 -11.693 Td [(\016)]TJ
 0 g 0 G
@@ -126,7 +126,7 @@ BT
 0 g 0 G
  -16.398 -12.155 Td [(\225)]TJ
 0 g 0 G
-/F78 9.9626 Tf 9.424 0.1 Td [(Image)-250(Segmentation)-250(and)-250(Region)-250(Coloring)-250(System)]TJ/F84 9.9626 Tf [-24684(Apr)74(.)-310(2026)]TJ/F88 9.9626 Tf 0 -12.055 Td [(Instructor:)]TJ/F84 9.9626 Tf [-310(Pr)18(of.)-310(Shoudong)-250(Han,)-250(HUST)74(;)]TJ
+/F78 9.9626 Tf 9.424 0.1 Td 0 0 0.78 rg [(Image)-250(Segmentation)-250(and)-250(Region)-250(Coloring)-250(System)]TJ 0 g /F84 9.9626 Tf [-24684(Apr)74(.)-310(2026)]TJ/F88 9.9626 Tf 0 -12.055 Td [(Instructor:)]TJ/F84 9.9626 Tf [-310(Pr)18(of.)-310(Shoudong)-250(Han,)-250(HUST)74(;)]TJ
 0 g 0 G
 /F85 7.2667 Tf 0.066 -11.594 Td [(\016)]TJ
 0 g 0 G
@@ -981,14 +981,28 @@ endobj
 endobj
 41 0 obj
 <<
+/Type /Annot
+/Subtype /Link
+/Rect [ 157.208421 270.018 212.291636 280.359 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057bdncs\056hust\056edu\056cn\057)
+>>
+/P 3 0 R
+>>
+endobj
+42 0 obj
+<<
 /Type /Page
-/Contents 42 0 R
-/Resources 43 0 R
+/Contents 43 0 R
+/Resources 44 0 R
 /MediaBox [ 0 0 595.276 841.89 ]
 /Parent 2 0 R
 >>
 endobj
-42 0 obj
+43 0 obj
 <<
 /Length 957
 >>
@@ -1017,7 +1031,7 @@ ET
 
 endstream
 endobj
-43 0 obj
+44 0 obj
 <<
 /Font <<
 /F78 6 0 R
@@ -1026,264 +1040,264 @@ endobj
 /ProcSet [ /PDF /Text ]
 >>
 endobj
-44 0 obj
-<<
-/Type /Outlines
-/First 45 0 R
-/Last 53 0 R
-/Count 9
->>
-endobj
 45 0 obj
 <<
-/Next 46 0 R
-/Title 54 0 R
-/A 55 0 R
-/Parent 44 0 R
+/Type /Outlines
+/First 46 0 R
+/Last 54 0 R
+/Count 9
 >>
 endobj
 46 0 obj
 <<
 /Next 47 0 R
-/Prev 45 0 R
-/Title 56 0 R
-/A 57 0 R
-/Parent 44 0 R
+/Title 55 0 R
+/A 56 0 R
+/Parent 45 0 R
 >>
 endobj
 47 0 obj
 <<
 /Next 48 0 R
-/Title 58 0 R
-/A 59 0 R
-/Parent 44 0 R
 /Prev 46 0 R
+/Title 57 0 R
+/A 58 0 R
+/Parent 45 0 R
 >>
 endobj
 48 0 obj
 <<
 /Next 49 0 R
-/Title 60 0 R
-/A 61 0 R
-/Parent 44 0 R
+/Title 59 0 R
+/A 60 0 R
+/Parent 45 0 R
 /Prev 47 0 R
 >>
 endobj
 49 0 obj
 <<
 /Next 50 0 R
-/Title 62 0 R
-/A 63 0 R
-/Parent 44 0 R
+/Title 61 0 R
+/A 62 0 R
+/Parent 45 0 R
 /Prev 48 0 R
 >>
 endobj
 50 0 obj
 <<
 /Next 51 0 R
-/Title 64 0 R
-/A 65 0 R
-/Parent 44 0 R
+/Title 63 0 R
+/A 64 0 R
+/Parent 45 0 R
 /Prev 49 0 R
 >>
 endobj
 51 0 obj
 <<
 /Next 52 0 R
-/Title 66 0 R
-/A 67 0 R
-/Parent 44 0 R
+/Title 65 0 R
+/A 66 0 R
+/Parent 45 0 R
 /Prev 50 0 R
 >>
 endobj
 52 0 obj
 <<
 /Next 53 0 R
-/Title 68 0 R
-/A 69 0 R
-/Parent 44 0 R
+/Title 67 0 R
+/A 68 0 R
+/Parent 45 0 R
 /Prev 51 0 R
 >>
 endobj
 53 0 obj
 <<
-/Title 70 0 R
-/A 71 0 R
-/Parent 44 0 R
+/Next 54 0 R
+/Title 69 0 R
+/A 70 0 R
+/Parent 45 0 R
 /Prev 52 0 R
 >>
 endobj
 54 0 obj
-(\376\377\000R\000e\000s\000e\000a\000r\000c\000h\000 \000I\000n\000t\000e\000r\000e\000s\000t\000s)
+<<
+/Title 71 0 R
+/A 72 0 R
+/Parent 45 0 R
+/Prev 53 0 R
+>>
 endobj
 55 0 obj
+(\376\377\000R\000e\000s\000e\000a\000r\000c\000h\000 \000I\000n\000t\000e\000r\000e\000s\000t\000s)
+endobj
+56 0 obj
 <<
 /S /GoTo
 /D (section\0561)
 >>
 endobj
-56 0 obj
+57 0 obj
 (\376\377\000E\000d\000u\000c\000a\000t\000i\000o\000n)
 endobj
-57 0 obj
+58 0 obj
 <<
 /S /GoTo
 /D (section\0562)
 >>
 endobj
-58 0 obj
+59 0 obj
 (\376\377\000P\000u\000b\000l\000i\000c\000a\000t\000i\000o\000n\000s\000 \000\046\000 \000P\000r\000e\000p\000r\000i\000n\000t\000s)
 endobj
-59 0 obj
+60 0 obj
 <<
 /S /GoTo
 /D (section\0563)
 >>
 endobj
-60 0 obj
+61 0 obj
 (\376\377\000S\000e\000l\000e\000c\000t\000e\000d\000 \000P\000r\000o\000j\000e\000c\000t\000s)
 endobj
-61 0 obj
+62 0 obj
 <<
 /S /GoTo
 /D (section\0564)
 >>
 endobj
-62 0 obj
+63 0 obj
 (\376\377\000R\000e\000s\000e\000a\000r\000c\000h\000 \000E\000x\000p\000e\000r\000i\000e\000n\000c\000e\000s)
 endobj
-63 0 obj
+64 0 obj
 <<
 /S /GoTo
 /D (section\0565)
 >>
 endobj
-64 0 obj
+65 0 obj
 (\376\377\000S\000e\000r\000v\000i\000c\000e)
 endobj
-65 0 obj
+66 0 obj
 <<
 /S /GoTo
 /D (section\0566)
 >>
 endobj
-66 0 obj
+67 0 obj
 (\376\377\000A\000c\000a\000d\000e\000m\000i\000c\000 \000A\000c\000t\000i\000v\000i\000t\000i\000e\000s)
 endobj
-67 0 obj
+68 0 obj
 <<
 /S /GoTo
 /D (section\0567)
 >>
 endobj
-68 0 obj
+69 0 obj
 (\376\377\000H\000o\000n\000o\000r\000s\000 \000a\000n\000d\000 \000A\000w\000a\000r\000d\000s)
 endobj
-69 0 obj
+70 0 obj
 <<
 /S /GoTo
 /D (section\0568)
 >>
 endobj
-70 0 obj
+71 0 obj
 (\376\377\000P\000r\000o\000f\000e\000s\000s\000i\000o\000n\000a\000l\000 \000S\000k\000i\000l\000l\000s)
 endobj
-71 0 obj
+72 0 obj
 <<
 /S /GoTo
 /D (section\0569)
 >>
 endobj
-72 0 obj
-<<
-/Dests 73 0 R
->>
-endobj
 73 0 obj
 <<
-/Kids [ 74 0 R 81 0 R ]
-/Limits [ (Doc\055Start) (section\0569) ]
+/Dests 74 0 R
 >>
 endobj
 74 0 obj
 <<
-/Names [ (Doc\055Start) 75 0 R (page\0561) 76 0 R (page\0562) 77 0 R (section\0561) 78 0 R (section\0562) 79 0 R (section\0563) 80 0 R ]
-/Limits [ (Doc\055Start) (section\0563) ]
+/Kids [ 75 0 R 82 0 R ]
+/Limits [ (Doc\055Start) (section\0569) ]
 >>
 endobj
 75 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 803.73 null ]
+/Names [ (Doc\055Start) 76 0 R (page\0561) 77 0 R (page\0562) 78 0 R (section\0561) 79 0 R (section\0562) 80 0 R (section\0563) 81 0 R ]
+/Limits [ (Doc\055Start) (section\0563) ]
 >>
 endobj
 76 0 obj
 <<
-/D [ 3 0 R /XYZ 38.6 841.592 null ]
+/D [ 3 0 R /XYZ 39.6 803.73 null ]
 >>
 endobj
 77 0 obj
 <<
-/D [ 41 0 R /XYZ 38.6 841.592 null ]
+/D [ 3 0 R /XYZ 38.6 841.592 null ]
 >>
 endobj
 78 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 763.786 null ]
+/D [ 42 0 R /XYZ 38.6 841.592 null ]
 >>
 endobj
 79 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 685.904 null ]
+/D [ 3 0 R /XYZ 39.6 763.786 null ]
 >>
 endobj
 80 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 619.692 null ]
+/D [ 3 0 R /XYZ 39.6 685.904 null ]
 >>
 endobj
 81 0 obj
 <<
-/Names [ (section\0564) 82 0 R (section\0565) 83 0 R (section\0566) 84 0 R (section\0567) 85 0 R (section\0568) 86 0 R (section\0569) 87 0 R ]
-/Limits [ (section\0564) (section\0569) ]
+/D [ 3 0 R /XYZ 39.6 619.692 null ]
 >>
 endobj
 82 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 549.675 null ]
+/Names [ (section\0564) 83 0 R (section\0565) 84 0 R (section\0566) 85 0 R (section\0567) 86 0 R (section\0568) 87 0 R (section\0569) 88 0 R ]
+/Limits [ (section\0564) (section\0569) ]
 >>
 endobj
 83 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 408.364 null ]
+/D [ 3 0 R /XYZ 39.6 549.675 null ]
 >>
 endobj
 84 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 257.749 null ]
+/D [ 3 0 R /XYZ 39.6 408.364 null ]
 >>
 endobj
 85 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 215.279 null ]
+/D [ 3 0 R /XYZ 39.6 257.749 null ]
 >>
 endobj
 86 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 168.763 null ]
+/D [ 3 0 R /XYZ 39.6 215.279 null ]
 >>
 endobj
 87 0 obj
 <<
-/D [ 3 0 R /XYZ 39.6 85.635 null ]
+/D [ 3 0 R /XYZ 39.6 168.763 null ]
 >>
 endobj
 88 0 obj
+<<
+/D [ 3 0 R /XYZ 39.6 85.635 null ]
+>>
+endobj
+89 0 obj
 <<
 /S /GoTo
 /D [ 3 0 R /Fit ]
 >>
 endobj
-89 0 obj
+90 0 obj
 <<
 /Producer (pdfTeX\0551\05640\05628)
 /Author ()
@@ -1297,120 +1311,136 @@ endobj
 /PTEX.Fullbanner (This is pdfTeX\054 Version 3\056141592653\0552\0566\0551\05640\05628 \050TeX Live 2025\051 kpathsea version 6\0564\0561)
 >>
 endobj
-90 0 obj
+91 0 obj
 <<
 /Type /Annot
 /Subtype /Link
-/Rect [ 157.208421 270.018 212.291636 280.359 ]
+/Rect [ 46.773 505.061521 306.557758 514.765521 ]
 /Border [ 0 0 0 ]
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057bdncs\056hust\056edu\056cn\057)
+/URI (https\072\057\057github\056com\057Fanxyjumping\057omission\055deception\055benchmark)
+>>
+/P 3 0 R
+>>
+endobj
+92 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 46.773 456.842521 273.980056 466.546521 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057Fanxyjumping\057sampling\137colouring)
 >>
 /P 3 0 R
 >>
 endobj
 xref
-0 91
+0 93
 0000000000 65535 f 
 0000000015 00000 n 
 0000000137 00000 n 
 0000000203 00000 n 
-0000000398 00000 n 
-0000010102 00000 n 
-0000010218 00000 n 
-0000010402 00000 n 
-0000010966 00000 n 
-0000031507 00000 n 
-0000031884 00000 n 
-0000032307 00000 n 
-0000033078 00000 n 
-0000033264 00000 n 
-0000033949 00000 n 
-0000057642 00000 n 
-0000058211 00000 n 
-0000058982 00000 n 
-0000059169 00000 n 
-0000059769 00000 n 
-0000078445 00000 n 
-0000078801 00000 n 
-0000079573 00000 n 
-0000079731 00000 n 
-0000079965 00000 n 
-0000087092 00000 n 
-0000087116 00000 n 
-0000088089 00000 n 
-0000088280 00000 n 
-0000088600 00000 n 
-0000098586 00000 n 
-0000098847 00000 n 
-0000099619 00000 n 
-0000099825 00000 n 
-0000100038 00000 n 
-0000100310 00000 n 
-0000100528 00000 n 
-0000100744 00000 n 
-0000100947 00000 n 
-0000101194 00000 n 
-0000101393 00000 n 
-0000101599 00000 n 
-0000101715 00000 n 
-0000102724 00000 n 
-0000102805 00000 n 
-0000102879 00000 n 
-0000102953 00000 n 
-0000103040 00000 n 
-0000103127 00000 n 
-0000103214 00000 n 
-0000103301 00000 n 
-0000103388 00000 n 
-0000103475 00000 n 
-0000103562 00000 n 
-0000103636 00000 n 
-0000103753 00000 n 
-0000103802 00000 n 
-0000103874 00000 n 
-0000103923 00000 n 
-0000104073 00000 n 
-0000104122 00000 n 
-0000104234 00000 n 
-0000104283 00000 n 
-0000104410 00000 n 
-0000104459 00000 n 
-0000104521 00000 n 
-0000104570 00000 n 
-0000104692 00000 n 
-0000104741 00000 n 
-0000104853 00000 n 
-0000104902 00000 n 
-0000105024 00000 n 
-0000105073 00000 n 
-0000105109 00000 n 
-0000105197 00000 n 
-0000105398 00000 n 
-0000105455 00000 n 
-0000105513 00000 n 
-0000105572 00000 n 
-0000105630 00000 n 
-0000105688 00000 n 
-0000105746 00000 n 
-0000105953 00000 n 
-0000106011 00000 n 
-0000106069 00000 n 
-0000106127 00000 n 
-0000106185 00000 n 
-0000106243 00000 n 
-0000106300 00000 n 
-0000106349 00000 n 
-0000106701 00000 n 
+0000000412 00000 n 
+0000010150 00000 n 
+0000010266 00000 n 
+0000010450 00000 n 
+0000011014 00000 n 
+0000031555 00000 n 
+0000031932 00000 n 
+0000032355 00000 n 
+0000033126 00000 n 
+0000033312 00000 n 
+0000033997 00000 n 
+0000057690 00000 n 
+0000058259 00000 n 
+0000059030 00000 n 
+0000059217 00000 n 
+0000059817 00000 n 
+0000078493 00000 n 
+0000078849 00000 n 
+0000079621 00000 n 
+0000079779 00000 n 
+0000080013 00000 n 
+0000087140 00000 n 
+0000087164 00000 n 
+0000088137 00000 n 
+0000088328 00000 n 
+0000088648 00000 n 
+0000098634 00000 n 
+0000098895 00000 n 
+0000099667 00000 n 
+0000099873 00000 n 
+0000100086 00000 n 
+0000100358 00000 n 
+0000100576 00000 n 
+0000100792 00000 n 
+0000100995 00000 n 
+0000101242 00000 n 
+0000101441 00000 n 
+0000101647 00000 n 
+0000101858 00000 n 
+0000101974 00000 n 
+0000102983 00000 n 
+0000103064 00000 n 
+0000103138 00000 n 
+0000103212 00000 n 
+0000103299 00000 n 
+0000103386 00000 n 
+0000103473 00000 n 
+0000103560 00000 n 
+0000103647 00000 n 
+0000103734 00000 n 
+0000103821 00000 n 
+0000103895 00000 n 
+0000104012 00000 n 
+0000104061 00000 n 
+0000104133 00000 n 
+0000104182 00000 n 
+0000104332 00000 n 
+0000104381 00000 n 
+0000104493 00000 n 
+0000104542 00000 n 
+0000104669 00000 n 
+0000104718 00000 n 
+0000104780 00000 n 
+0000104829 00000 n 
+0000104951 00000 n 
+0000105000 00000 n 
+0000105112 00000 n 
+0000105161 00000 n 
+0000105283 00000 n 
+0000105332 00000 n 
+0000105368 00000 n 
+0000105456 00000 n 
+0000105657 00000 n 
+0000105714 00000 n 
+0000105772 00000 n 
+0000105831 00000 n 
+0000105889 00000 n 
+0000105947 00000 n 
+0000106005 00000 n 
+0000106212 00000 n 
+0000106270 00000 n 
+0000106328 00000 n 
+0000106386 00000 n 
+0000106444 00000 n 
+0000106502 00000 n 
+0000106559 00000 n 
+0000106608 00000 n 
+0000106960 00000 n 
+0000107210 00000 n 
 trailer
 <<
-/Size 91
+/Size 93
 /Root 1 0 R
-/Info 89 0 R
+/Info 90 0 R
 /ID [ <8bdc875a2f3a8bfc504d6954f45c0b55> <8bdc875a2f3a8bfc504d6954f45c0b55> ]
 >>
 startxref
-106912
+107447
 %%EOF
