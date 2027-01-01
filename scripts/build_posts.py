@@ -328,7 +328,7 @@ def render_footer(depth: int) -> str:
     prefix = "../" * depth
     return f"""    <footer class="site-footer">
       <p>
-        &copy; 2026 {AUTHOR}. All rights reserved.
+        &copy; 2027 {AUTHOR}. All rights reserved.
         <br>
         <span class="template-credit"><a href="https://github.com/Fanxyjumping/Xiaoyuf-homepage-template">Xiaoyuf Homepage Template</a> by <a href="{prefix}index.html">Xiaoyu Fan</a></span>
       </p>
