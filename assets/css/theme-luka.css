@@ -603,6 +603,10 @@ body.theme-luka .writing-grid {
   align-items: start;
 }
 
+body.theme-luka .reading-grid {
+  grid-template-columns: max-content minmax(0, 1fr);
+}
+
 body.theme-luka .year-sidebar {
   position: sticky;
   top: 6em;
