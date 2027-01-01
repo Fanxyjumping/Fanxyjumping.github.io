@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 POSTS_DIR = ROOT / "posts"
 WRITING_DIR = ROOT / "writing"
 AUTHOR = "Xiaoyu Fan"
-TAGLINE = "I and the world, is a frame of moment."
+TAGLINE = "Science is better when it is shared."
 
 
 @dataclass
@@ -271,15 +271,20 @@ def page_template(title: str, description: str, body: str, depth: int) -> str:
   <link rel="icon" href="{prefix}assets/img/favicon.jpg" type="image/jpeg">
 
   <link rel="stylesheet" href="{prefix}assets/css/font_sans_serif.css">
-  <link rel="stylesheet" href="{prefix}assets/css/theme-luka.css">
+  <script>try {{ document.documentElement.dataset.theme = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light'; }} catch (error) {{ document.documentElement.dataset.theme = 'light'; }}</script>
+  <link rel="stylesheet" href="{prefix}assets/css/theme-luka.css?v=20260929-moon">
 </head>
 <body class="theme-luka">
   <nav class="top-nav">
     <div class="nav-container">
       <a class="nav-title" href="{prefix}index.html">{AUTHOR}</a>
-      <div class="nav-links fancy" aria-label="Primary navigation">
-        <a href="{prefix}index.html">Main</a>
-        <a class="active" href="{prefix}writing/index.html">Writing</a>
+      <div class="nav-actions">
+        <div class="nav-links fancy" aria-label="Primary navigation">
+          <a href="{prefix}index.html">Main</a>
+          <a class="active" href="{prefix}writing/index.html">Writing</a>
+          <a href="{prefix}reading/index.html">Reading</a>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="theme-moon" aria-hidden="true"></span><span class="theme-sun" aria-hidden="true">☼</span></button>
       </div>
     </div>
   </nav>
@@ -287,6 +292,7 @@ def page_template(title: str, description: str, body: str, depth: int) -> str:
 {body}
 
   <script src="{prefix}assets/js/scale.fix.js"></script>
+  <script src="{prefix}assets/js/theme.js?v=20260929"></script>
 </body>
 </html>
 """

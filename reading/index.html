@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading - Xiaoyu Fan</title>
+  <meta name="description" content="Recommended reading by Xiaoyu Fan.">
+  <link rel="icon" href="../assets/img/favicon.jpg" type="image/jpeg">
+
+  <link rel="stylesheet" href="../assets/css/font_sans_serif.css">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light'; } catch (error) { document.documentElement.dataset.theme = 'light'; }</script>
+  <link rel="stylesheet" href="../assets/css/theme-luka.css?v=20260929-moon">
+</head>
+<body class="theme-luka">
+  <nav class="top-nav">
+    <div class="nav-container">
+      <a class="nav-title" href="../index.html">Xiaoyu Fan</a>
+      <div class="nav-actions">
+        <div class="nav-links fancy" aria-label="Primary navigation">
+          <a href="../index.html">Main</a>
+          <a href="../writing/index.html">Writing</a>
+          <a class="active" aria-current="page" href="../reading/index.html">Reading</a>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="theme-moon" aria-hidden="true"></span><span class="theme-sun" aria-hidden="true">☼</span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrapper writing-layout">
+    <div class="writing-grid">
+      <aside class="year-sidebar boxed">
+        <div class="year-sidebar-title">By Topic</div>
+        <nav class="year-sidebar-links fancy" aria-label="Reading by topic">
+          <a href="#agent-evaluation">Agent Evaluation</a>
+        </nav>
+      </aside>
+
+      <main class="boxed writing-content">
+        <h1 class="page-title">Reading</h1>
+
+        <p class="writing-intro">
+          Here is a list of blogs that I recommend, reflecting some of the issues I have been following recently or have followed in the past
+        </p>
+
+        <section id="agent-evaluation" class="section">
+          <h2 class="section-title">Agent Evaluation</h2>
+          <ol class="post-list">
+            <li class="post-item">
+              <p class="post-title fancy" lang="zh-CN"><a href="https://mp.weixin.qq.com/s/5Tvv8g20CybjbT0a7iUfHw">AI Agent 应用精细化评测：评测体系设计与工程实践</a></p>
+              <p class="post-date" lang="zh-CN">阿里技术</p>
+              <p class="post-summary" lang="zh-CN">针对黑盒评测难定位根因的痛点，按感知、规划、记忆、工具拆解，构建“质量×成本×性能”指标体系；结合8类评测集（支持Mock/Real双模式）、结构化LLM裁判与无侵入Trace埋点，落地可配置、可复用的多Agent可视化评测平台。</p>
+            </li>
+            <li class="post-item">
+              <p class="post-title fancy" lang="zh-CN"><a href="https://tech.meituan.com/2026/08/07/Agent-Evaluation.html">Agent评测漫谈 —— 由浅入深讲解Agent评测</a></p>
+              <p class="post-date" lang="zh-CN">美团技术团队</p>
+              <p class="post-summary" lang="zh-CN">其中前两章系统介绍了评测是什么，以及如何建立评测体系；其中第二章是美团图灵Agent评测团队深入美团各业务团队BP总结出的实践经验，是我们在两年实践过程中逐步打磨出来的认知。</p>
+            </li>
+            <li class="post-item">
+              <p class="post-title fancy" lang="zh-CN"><a href="https://aws.amazon.com/cn/blogs/china/part-2-enterprise-intelligent-validation/">评估企业级智能体：从原型验证到生产就绪</a></p>
+              <p class="post-date">AWS Blog</p>
+              <p class="post-summary" lang="zh-CN">Agent Evaluation 究竟要评什么维度？有哪些方法？如何从零构建一套在企业规模下真正可用的评估体系？ 本篇就来回答它们。</p>
+            </li>
+          </ol>
+        </section>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <p>
+        &copy; 2026 Xiaoyu Fan. All rights reserved.
+        <br>
+        <span class="template-credit"><a href="https://github.com/Fanxyjumping/Xiaoyuf-homepage-template">Xiaoyuf Homepage Template</a> by <a href="../index.html">Xiaoyu Fan</a></span>
+      </p>
+    </footer>
+  </div>
+
+  <script src="../assets/js/scale.fix.js"></script>
+  <script src="../assets/js/theme.js?v=20260929"></script>
+</body>
+</html>
